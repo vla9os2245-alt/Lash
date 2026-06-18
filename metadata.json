@@ -1,0 +1,6 @@
+{
+  "name": "Lash Studio Assistant",
+  "description": "Удобное CRM-приложение для мастеров наращивания ресниц: интерактивный календарь записей, учет материалов и подробная база лэш-карт клиентов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
